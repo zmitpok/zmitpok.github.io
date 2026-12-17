@@ -1,0 +1,1 @@
+.ls-search-tabs{flex-wrap:wrap;gap:8px;margin-top:34px;display:flex}.ls-search-tabs a{background:var(--paper);min-height:46px;color:inherit;align-items:center;gap:8px;padding:0 18px;text-decoration:none;display:flex}.ls-search-tabs a[aria-current=page]{background:var(--blue);color:var(--paper)}.ls-search-tabs em{font-size:var(--t-cap);font-style:normal}
